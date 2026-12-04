@@ -3485,6 +3485,13 @@
                    dur="1.832s" begin="0s" fill="freeze" />
         </rect>
       
+        <rect x="611" y="65" width="11" height="11" rx="2"
+              class="cal-lvl-0">
+          
+          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7277;1"
+                   dur="1.836s" begin="0s" fill="freeze" />
+        </rect>
+      
     </g>
 
     <!-- ART ZONE: Contributions Card Foreground -->
