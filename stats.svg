@@ -1112,7 +1112,7 @@
 
     <rect width="720" height="210" rx="18" class="card-bg" filter="url(#card-shadow)" />
     <text x="30" y="48" class="text-title">Contributions</text>
-    <text x="690" y="48" class="text-title" text-anchor="end" style="font-weight: bold; font-family: system-ui;">8,030</text>
+    <text x="690" y="48" class="text-title" text-anchor="end" style="font-weight: bold; font-family: system-ui;">8,022</text>
 
     <!-- Classic GitHub-style calendar: weekday labels, month labels, week/day grid -->
     <g transform="translate(66, 92)">
@@ -1124,47 +1124,45 @@
       
         <text x="0" y="-8" class="text-cal-label">Jan</text>
       
-        <text x="39" y="-8" class="text-cal-label">Feb</text>
+        <text x="78" y="-8" class="text-cal-label">Mar</text>
       
-        <text x="91" y="-8" class="text-cal-label">Mar</text>
+        <text x="143" y="-8" class="text-cal-label">Apr</text>
       
-        <text x="156" y="-8" class="text-cal-label">Apr</text>
+        <text x="195" y="-8" class="text-cal-label">May</text>
       
-        <text x="208" y="-8" class="text-cal-label">May</text>
+        <text x="260" y="-8" class="text-cal-label">Jun</text>
       
-        <text x="273" y="-8" class="text-cal-label">Jun</text>
+        <text x="312" y="-8" class="text-cal-label">Jul</text>
       
-        <text x="325" y="-8" class="text-cal-label">Jul</text>
+        <text x="364" y="-8" class="text-cal-label">Aug</text>
       
-        <text x="377" y="-8" class="text-cal-label">Aug</text>
+        <text x="429" y="-8" class="text-cal-label">Sep</text>
       
-        <text x="442" y="-8" class="text-cal-label">Sep</text>
+        <text x="481" y="-8" class="text-cal-label">Oct</text>
       
-        <text x="494" y="-8" class="text-cal-label">Oct</text>
+        <text x="533" y="-8" class="text-cal-label">Nov</text>
       
-        <text x="546" y="-8" class="text-cal-label">Nov</text>
-      
-        <text x="611" y="-8" class="text-cal-label">Dec</text>
+        <text x="598" y="-8" class="text-cal-label">Dec</text>
       
 
       <!-- Cells are drawn fully visible and the fade-in starts at 0s, holding at 0 until each cell's stagger point. Anything that doesn't run SMIL (static previews, snapshots) still shows the finished calendar instead of an empty grid. -->
       
         <rect x="0" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0000;1"
                    dur="0.5s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="0" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0079;1"
                    dur="0.504s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="0" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0157;1"
                    dur="0.508s" begin="0s" fill="freeze" />
@@ -1178,7 +1176,7 @@
         </rect>
       
         <rect x="0" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0310;1"
                    dur="0.516s" begin="0s" fill="freeze" />
@@ -1199,14 +1197,14 @@
         </rect>
       
         <rect x="13" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0530;1"
                    dur="0.528s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="13" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.0602;1"
                    dur="0.532s" begin="0s" fill="freeze" />
@@ -1388,21 +1386,21 @@
         </rect>
       
         <rect x="52" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2138;1"
                    dur="0.636s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="65" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2188;1"
                    dur="0.64s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="65" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2236;1"
                    dur="0.644s" begin="0s" fill="freeze" />
@@ -1437,21 +1435,21 @@
         </rect>
       
         <rect x="65" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2470;1"
                    dur="0.664s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="78" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2515;1"
                    dur="0.668s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="78" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2560;1"
                    dur="0.6719999999999999s" begin="0s" fill="freeze" />
@@ -1899,7 +1897,7 @@
         </rect>
       
         <rect x="195" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4612;1"
                    dur="0.9279999999999999s" begin="0s" fill="freeze" />
@@ -1948,7 +1946,7 @@
         </rect>
       
         <rect x="208" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4770;1"
                    dur="0.956s" begin="0s" fill="freeze" />
@@ -2039,21 +2037,21 @@
         </rect>
       
         <rect x="234" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5040;1"
                    dur="1.008s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="234" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5059;1"
                    dur="1.012s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="234" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5079;1"
                    dur="1.016s" begin="0s" fill="freeze" />
@@ -2067,21 +2065,21 @@
         </rect>
       
         <rect x="234" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5117;1"
                    dur="1.024s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="234" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5136;1"
                    dur="1.028s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="247" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5155;1"
                    dur="1.032s" begin="0s" fill="freeze" />
@@ -2102,21 +2100,21 @@
         </rect>
       
         <rect x="247" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5211;1"
                    dur="1.044s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="247" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5229;1"
                    dur="1.048s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="247" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5247;1"
                    dur="1.052s" begin="0s" fill="freeze" />
@@ -2193,42 +2191,42 @@
         </rect>
       
         <rect x="273" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5438;1"
                    dur="1.096s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="273" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5455;1"
                    dur="1.1s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="273" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5471;1"
                    dur="1.104s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="273" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5487;1"
                    dur="1.108s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="273" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5504;1"
                    dur="1.112s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="286" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5520;1"
                    dur="1.116s" begin="0s" fill="freeze" />
@@ -2242,21 +2240,21 @@
         </rect>
       
         <rect x="286" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5552;1"
                    dur="1.124s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="286" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5567;1"
                    dur="1.1280000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="286" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5583;1"
                    dur="1.1320000000000001s" begin="0s" fill="freeze" />
@@ -2270,42 +2268,42 @@
         </rect>
       
         <rect x="286" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5614;1"
                    dur="1.1400000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="299" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5629;1"
                    dur="1.1440000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="299" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5645;1"
                    dur="1.1480000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="299" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5660;1"
                    dur="1.1520000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="299" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5675;1"
                    dur="1.1560000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="299" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5690;1"
                    dur="1.1600000000000001s" begin="0s" fill="freeze" />
@@ -2319,63 +2317,63 @@
         </rect>
       
         <rect x="299" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5719;1"
                    dur="1.1680000000000001s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5734;1"
                    dur="1.1720000000000002s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5748;1"
                    dur="1.1760000000000002s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5763;1"
                    dur="1.1800000000000002s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5777;1"
                    dur="1.1840000000000002s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5791;1"
                    dur="1.188s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5805;1"
                    dur="1.192s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="312" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5819;1"
                    dur="1.196s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="325" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5833;1"
                    dur="1.2s" begin="0s" fill="freeze" />
@@ -2389,7 +2387,7 @@
         </rect>
       
         <rect x="325" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5861;1"
                    dur="1.208s" begin="0s" fill="freeze" />
@@ -2403,70 +2401,70 @@
         </rect>
       
         <rect x="325" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5888;1"
                    dur="1.216s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="325" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5902;1"
                    dur="1.22s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="325" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5915;1"
                    dur="1.224s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5928;1"
                    dur="1.228s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5942;1"
                    dur="1.232s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5955;1"
                    dur="1.236s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5968;1"
                    dur="1.24s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5981;1"
                    dur="1.244s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5994;1"
                    dur="1.248s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="338" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6006;1"
                    dur="1.252s" begin="0s" fill="freeze" />
@@ -2487,14 +2485,14 @@
         </rect>
       
         <rect x="351" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6044;1"
                    dur="1.264s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="351" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6057;1"
                    dur="1.268s" begin="0s" fill="freeze" />
@@ -2529,28 +2527,28 @@
         </rect>
       
         <rect x="364" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6118;1"
                    dur="1.288s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="364" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6130;1"
                    dur="1.292s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="364" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6142;1"
                    dur="1.296s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="364" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6154;1"
                    dur="1.3s" begin="0s" fill="freeze" />
@@ -2571,7 +2569,7 @@
         </rect>
       
         <rect x="377" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6189;1"
                    dur="1.312s" begin="0s" fill="freeze" />
@@ -2585,21 +2583,21 @@
         </rect>
       
         <rect x="377" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6212;1"
                    dur="1.3199999999999998s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="377" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6224;1"
                    dur="1.3239999999999998s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="377" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6235;1"
                    dur="1.3279999999999998s" begin="0s" fill="freeze" />
@@ -2620,7 +2618,7 @@
         </rect>
       
         <rect x="390" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6269;1"
                    dur="1.3399999999999999s" begin="0s" fill="freeze" />
@@ -2634,21 +2632,21 @@
         </rect>
       
         <rect x="390" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6291;1"
                    dur="1.3479999999999999s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="390" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6302;1"
                    dur="1.3519999999999999s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="390" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6313;1"
                    dur="1.3559999999999999s" begin="0s" fill="freeze" />
@@ -2662,7 +2660,7 @@
         </rect>
       
         <rect x="390" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6334;1"
                    dur="1.3639999999999999s" begin="0s" fill="freeze" />
@@ -2683,7 +2681,7 @@
         </rect>
       
         <rect x="403" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6366;1"
                    dur="1.376s" begin="0s" fill="freeze" />
@@ -2697,7 +2695,7 @@
         </rect>
       
         <rect x="403" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6387;1"
                    dur="1.384s" begin="0s" fill="freeze" />
@@ -2718,28 +2716,28 @@
         </rect>
       
         <rect x="416" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6418;1"
                    dur="1.396s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="416" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6429;1"
                    dur="1.4s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="416" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6439;1"
                    dur="1.404s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="416" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6449;1"
                    dur="1.408s" begin="0s" fill="freeze" />
@@ -2760,14 +2758,14 @@
         </rect>
       
         <rect x="416" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6479;1"
                    dur="1.42s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="429" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6489;1"
                    dur="1.424s" begin="0s" fill="freeze" />
@@ -2788,7 +2786,7 @@
         </rect>
       
         <rect x="429" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6518;1"
                    dur="1.436s" begin="0s" fill="freeze" />
@@ -2858,56 +2856,56 @@
         </rect>
       
         <rect x="442" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6612;1"
                    dur="1.476s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6622;1"
                    dur="1.48s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6631;1"
                    dur="1.484s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6640;1"
                    dur="1.488s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6649;1"
                    dur="1.492s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6658;1"
                    dur="1.496s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-0">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6667;1"
                    dur="1.5s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="455" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6676;1"
                    dur="1.504s" begin="0s" fill="freeze" />
@@ -2921,7 +2919,7 @@
         </rect>
       
         <rect x="468" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6693;1"
                    dur="1.512s" begin="0s" fill="freeze" />
@@ -2942,7 +2940,7 @@
         </rect>
       
         <rect x="468" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6719;1"
                    dur="1.524s" begin="0s" fill="freeze" />
@@ -2956,7 +2954,7 @@
         </rect>
       
         <rect x="468" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6736;1"
                    dur="1.532s" begin="0s" fill="freeze" />
@@ -2977,21 +2975,21 @@
         </rect>
       
         <rect x="481" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6762;1"
                    dur="1.544s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="481" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6770;1"
                    dur="1.548s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="481" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6778;1"
                    dur="1.552s" begin="0s" fill="freeze" />
@@ -3026,14 +3024,14 @@
         </rect>
       
         <rect x="494" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6819;1"
                    dur="1.572s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="494" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6827;1"
                    dur="1.576s" begin="0s" fill="freeze" />
@@ -3061,28 +3059,28 @@
         </rect>
       
         <rect x="507" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6859;1"
                    dur="1.592s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="507" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6867;1"
                    dur="1.596s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="507" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6875;1"
                    dur="1.6s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="507" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6883;1"
                    dur="1.604s" begin="0s" fill="freeze" />
@@ -3096,7 +3094,7 @@
         </rect>
       
         <rect x="507" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6898;1"
                    dur="1.612s" begin="0s" fill="freeze" />
@@ -3117,21 +3115,21 @@
         </rect>
       
         <rect x="520" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6921;1"
                    dur="1.624s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="520" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6929;1"
                    dur="1.628s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="520" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6936;1"
                    dur="1.632s" begin="0s" fill="freeze" />
@@ -3145,14 +3143,14 @@
         </rect>
       
         <rect x="520" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6951;1"
                    dur="1.64s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="520" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6959;1"
                    dur="1.644s" begin="0s" fill="freeze" />
@@ -3180,21 +3178,21 @@
         </rect>
       
         <rect x="533" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6988;1"
                    dur="1.66s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="533" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6995;1"
                    dur="1.664s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="533" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7002;1"
                    dur="1.668s" begin="0s" fill="freeze" />
@@ -3222,7 +3220,7 @@
         </rect>
       
         <rect x="546" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7031;1"
                    dur="1.684s" begin="0s" fill="freeze" />
@@ -3236,14 +3234,14 @@
         </rect>
       
         <rect x="546" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7045;1"
                    dur="1.692s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="546" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7052;1"
                    dur="1.696s" begin="0s" fill="freeze" />
@@ -3271,14 +3269,14 @@
         </rect>
       
         <rect x="559" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7079;1"
                    dur="1.712s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="559" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-1">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7086;1"
                    dur="1.716s" begin="0s" fill="freeze" />
@@ -3292,56 +3290,56 @@
         </rect>
       
         <rect x="559" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7100;1"
                    dur="1.724s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="559" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7106;1"
                    dur="1.728s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="572" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7113;1"
                    dur="1.732s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="572" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7120;1"
                    dur="1.736s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="572" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7126;1"
                    dur="1.74s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="572" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7133;1"
                    dur="1.744s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="572" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-1">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7140;1"
                    dur="1.748s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="572" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7146;1"
                    dur="1.752s" begin="0s" fill="freeze" />
@@ -3355,7 +3353,7 @@
         </rect>
       
         <rect x="585" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-2">
+              class="cal-lvl-4">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7159;1"
                    dur="1.76s" begin="0s" fill="freeze" />
@@ -3369,14 +3367,14 @@
         </rect>
       
         <rect x="585" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7172;1"
                    dur="1.768s" begin="0s" fill="freeze" />
         </rect>
       
         <rect x="585" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-2">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7178;1"
                    dur="1.772s" begin="0s" fill="freeze" />
@@ -3404,7 +3402,7 @@
         </rect>
       
         <rect x="598" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-4">
+              class="cal-lvl-3">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7204;1"
                    dur="1.788s" begin="0s" fill="freeze" />
@@ -3453,52 +3451,10 @@
         </rect>
       
         <rect x="611" y="0" width="11" height="11" rx="2"
-              class="cal-lvl-3">
+              class="cal-lvl-0">
           
           <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7247;1"
                    dur="1.816s" begin="0s" fill="freeze" />
-        </rect>
-      
-        <rect x="611" y="13" width="11" height="11" rx="2"
-              class="cal-lvl-2">
-          
-          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7253;1"
-                   dur="1.82s" begin="0s" fill="freeze" />
-        </rect>
-      
-        <rect x="611" y="26" width="11" height="11" rx="2"
-              class="cal-lvl-2">
-          
-          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7259;1"
-                   dur="1.824s" begin="0s" fill="freeze" />
-        </rect>
-      
-        <rect x="611" y="39" width="11" height="11" rx="2"
-              class="cal-lvl-2">
-          
-          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7265;1"
-                   dur="1.828s" begin="0s" fill="freeze" />
-        </rect>
-      
-        <rect x="611" y="52" width="11" height="11" rx="2"
-              class="cal-lvl-2">
-          
-          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7271;1"
-                   dur="1.832s" begin="0s" fill="freeze" />
-        </rect>
-      
-        <rect x="611" y="65" width="11" height="11" rx="2"
-              class="cal-lvl-2">
-          
-          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7277;1"
-                   dur="1.836s" begin="0s" fill="freeze" />
-        </rect>
-      
-        <rect x="611" y="78" width="11" height="11" rx="2"
-              class="cal-lvl-0">
-          
-          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7283;1"
-                   dur="1.84s" begin="0s" fill="freeze" />
         </rect>
       
     </g>
@@ -3626,8 +3582,8 @@
     <g transform="translate(24, 68)">
       <text x="0" y="0" class="text-data-bold">83</text>
       <text x="0" y="24" class="text-data-label">Merged OSS PRs</text>
-      <text x="0" y="43" class="text-lang-pct" style="font-style: italic;">84-day streak</text>
-      <text x="0" y="61" class="text-lang-pct" style="font-style: italic;">Longest: 84 days</text>
+      <text x="0" y="43" class="text-lang-pct" style="font-style: italic;">85-day streak</text>
+      <text x="0" y="61" class="text-lang-pct" style="font-style: italic;">Longest: 85 days</text>
     </g>
 
     <!-- ART ZONE: Stats Card Foreground -->
