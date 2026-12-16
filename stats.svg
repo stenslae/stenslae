@@ -1112,7 +1112,7 @@
 
     <rect width="720" height="210" rx="18" class="card-bg" filter="url(#card-shadow)" />
     <text x="30" y="48" class="text-title">Contributions</text>
-    <text x="690" y="48" class="text-title" text-anchor="end" style="font-weight: bold; font-family: system-ui;">8,034</text>
+    <text x="690" y="48" class="text-title" text-anchor="end" style="font-weight: bold; font-family: system-ui;">8,035</text>
 
     <!-- Classic GitHub-style calendar: weekday labels, month labels, week/day grid -->
     <g transform="translate(66, 92)">
@@ -3471,6 +3471,13 @@
                    dur="1.824s" begin="0s" fill="freeze" />
         </rect>
       
+        <rect x="611" y="39" width="11" height="11" rx="2"
+              class="cal-lvl-0">
+          
+          <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7265;1"
+                   dur="1.828s" begin="0s" fill="freeze" />
+        </rect>
+      
     </g>
 
     <!-- ART ZONE: Contributions Card Foreground -->
@@ -3513,8 +3520,8 @@
           <!-- Drawn at full length, same static-fallback pattern as the calendar cells: the grow animation holds at 0 until this row's stagger point. -->
           
           
-          <rect x="0" y="8" width="283.1" height="4" rx="2" fill="url(#bar-grad)" filter="url(#bar-glow)" opacity="0.9">
-            <animate attributeName="width" values="0;0;283.1" keyTimes="0;0.1111;1"
+          <rect x="0" y="8" width="283.3" height="4" rx="2" fill="url(#bar-grad)" filter="url(#bar-glow)" opacity="0.9">
+            <animate attributeName="width" values="0;0;283.3" keyTimes="0;0.1111;1"
                      dur="1.3499999999999999s" begin="0s" fill="freeze"
                      calcMode="spline" keySplines="0 0 1 1;0.25 0.1 0.25 1" />
           </rect>
@@ -3622,10 +3629,10 @@
         <text x="0" y="0" class="text-tiny">• 6 guestbook signs</text>
       
       
-        <text x="0" y="16" class="text-tiny">• 128,031,267 bots caught</text>
+        <text x="0" y="16" class="text-tiny">• 130,533,884 bots caught</text>
       
       
-        <text x="0" y="32" class="text-tiny">• 917.53 GB fed to bots</text>
+        <text x="0" y="32" class="text-tiny">• 927.30 GB fed to bots</text>
       
     </g>
 
